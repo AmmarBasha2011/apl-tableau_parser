@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة tableau_parser للغة APL
 
 مكتبة tableau_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tableau_parser`.
